@@ -1,0 +1,9 @@
+invoice_no,line_no,invoice_date,depot,retailer_id,sku_code,status,net_value_inr
+B1,1,2025-04-02,Bhubaneswar,R1,AA-1,INVOICED,100
+B1,2,2025-04-02,Bhubaneswar,R1,BB-1,INVOICED,50
+B2,1,2025-04-10,Bhubaneswar,R1,AA-1,INVOICED,100
+B3,1,2025-04-20,Bhubaneswar,R1,AA-1,INVOICED,50
+B4,1,2025-05-03,Bhubaneswar,R1,BB-1,INVOICED,200
+C1,1,2025-04-05,Cuttack,R2,AA-1,INVOICED,300
+C2,1,2025-05-05,Cuttack,R3,CC-1,INVOICED,200
+C3,1,2025-05-06,Cuttack,R4,CC-1,CANCELLED,999
