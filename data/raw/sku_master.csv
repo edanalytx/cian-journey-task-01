@@ -1,0 +1,43 @@
+sku_code,sku_name,pack,category
+BV-108,Tea leaf,20 x 250 g,Beverages
+BV-114,Instant coffee,24 x 50 g,Beverages
+BV-122,Malt drink,12 x 500 g,Beverages
+BV-132,Cola PET,24 x 600 ml,Beverages
+BV-141,Mango drink,24 x 600 ml,Beverages
+BV-142,Packaged water,12 x 1 L,Beverages
+DF-108,Ghee,12 x 1 L,Dairy and frozen
+DF-118,Milk powder,24 x 500 g,Dairy and frozen
+DF-121,Paneer,20 x 200 g,Dairy and frozen
+DF-131,Ice cream cups,48 cups,Dairy and frozen
+HC-112,Detergent powder,12 x 1 kg,Home care
+HC-120,Detergent bar,60 x 150 g,Home care
+HC-124,Dishwash bar,72 x 120 g,Home care
+HC-133,Floor cleaner,12 x 1 L,Home care
+HC-136,Toilet cleaner,24 x 500 ml,Home care
+HC-148,Mosquito coil,60 packs,Home care
+HC-155,Agarbatti,96 packs,Home care
+PC-112,Bathing soap,48 x 100 g,Personal care
+PC-114,Toothpaste,36 x 150 g,Personal care
+PC-125,Shampoo sachets,16 strips x 16,Personal care
+PC-134,Hair oil,24 x 200 ml,Personal care
+PC-140,Talcum powder,24 x 100 g,Personal care
+PC-145,Face cream,24 x 50 g,Personal care
+PC-149,Toothbrush,72 pcs,Personal care
+PC-161,Handwash refill,24 x 185 ml,Personal care
+SB-112,Glucose biscuits,96 packs,Snacks and biscuits
+SB-115,Cream biscuits,72 packs,Snacks and biscuits
+SB-121,Potato chips,84 packs,Snacks and biscuits
+SB-132,Namkeen mixture,60 x 200 g,Snacks and biscuits
+SB-136,Instant noodles,96 packs,Snacks and biscuits
+SB-145,Rusk,48 x 300 g,Snacks and biscuits
+SB-152,Chocolate bars,120 pcs,Snacks and biscuits
+ST-113,Basmati rice,10 x 1 kg,Staples
+ST-115,Sona masoori rice,1 x 25 kg,Staples
+ST-124,Chakki atta,6 x 5 kg,Staples
+ST-134,Toor dal,10 x 1 kg,Staples
+ST-136,Moong dal,10 x 1 kg,Staples
+ST-144,Refined sunflower oil,12 x 1 L,Staples
+ST-152,Mustard oil,12 x 1 L,Staples
+ST-159,Iodised salt,25 x 1 kg,Staples
+ST-168,Sugar,1 x 25 kg,Staples
+ST-174,Besan,20 x 500 g,Staples

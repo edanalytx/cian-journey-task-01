@@ -1,0 +1,166 @@
+retailer_id,retailer_name,town,depot,channel
+R0001,Shree Ram Traders,Jatni,Bhubaneswar,Supermarket
+R0002,Om General Store,Jatni,Bhubaneswar,General store
+R0003,Raj Agencies,Puri,Bhubaneswar,Kirana
+R0004,Star General Store,Puri,Bhubaneswar,General store
+R0005,Kalinga General Store,Khordha,Bhubaneswar,General store
+R0006,Santoshi Mart,Nayagarh,Bhubaneswar,Kirana
+R0007,Kalinga Traders,Bhubaneswar,Bhubaneswar,Chemist
+R0008,Kalinga Bhandar,Nayagarh,Bhubaneswar,General store
+R0009,Maa Tarini General Store,Jatni,Bhubaneswar,Kirana
+R0010,Jagannath Stores,Khordha,Bhubaneswar,General store
+R0011,New Mart,Nayagarh,Bhubaneswar,Kirana
+R0012,Mahavir Enterprises,Nayagarh,Bhubaneswar,Kirana
+R0013,Om Mart,Balugaon,Bhubaneswar,Kirana
+R0014,Star Agencies,Jatni,Bhubaneswar,Kirana
+R0015,Biswanath Agencies,Khordha,Bhubaneswar,Kirana
+R0016,Laxmi General Store,Bhubaneswar,Bhubaneswar,Kirana
+R0017,New Mart,Balugaon,Bhubaneswar,Kirana
+R0018,Gayatri Bhandar,Balugaon,Bhubaneswar,Kirana
+R0019,Gayatri Agencies,Puri,Bhubaneswar,Kirana
+R0020,Shree Ram Agencies,Jatni,Bhubaneswar,General store
+R0021,Annapurna Traders,Puri,Bhubaneswar,Kirana
+R0022,Bharati Stores,Balugaon,Bhubaneswar,Kirana
+R0023,Krishna Stores,Puri,Bhubaneswar,General store
+R0024,Maa Tarini Enterprises,Nayagarh,Bhubaneswar,General store
+R0025,Mahavir Traders,Balugaon,Bhubaneswar,Kirana
+R0026,Star Kirana,Khordha,Bhubaneswar,Kirana
+R0027,Maa Tarini Stores,Khordha,Bhubaneswar,Kirana
+R0028,Star General Store,Balugaon,Bhubaneswar,Kirana
+R0029,Shree Ram Bhandar,Puri,Bhubaneswar,Kirana
+R0030,Sai Traders,Bhubaneswar,Bhubaneswar,Kirana
+R0031,Mahavir Bhandar,Puri,Bhubaneswar,Kirana
+R0032,Jagannath Agencies,Nayagarh,Bhubaneswar,Kirana
+R0033,Maa Tarini General Store,Nayagarh,Bhubaneswar,Chemist
+R0034,New Agencies,Nayagarh,Bhubaneswar,General store
+R0035,Om Kirana,Puri,Bhubaneswar,Supermarket
+R0036,Maa Tarini Stores,Balugaon,Bhubaneswar,General store
+R0037,Krishna Agencies,Nayagarh,Bhubaneswar,Chemist
+R0038,Utkal General Store,Khordha,Bhubaneswar,Kirana
+R0039,Laxmi Stores,Bhubaneswar,Bhubaneswar,Kirana
+R0040,Jagannath Agencies,Balugaon,Bhubaneswar,General store
+R0041,Maa Tarini Bhandar,Nayagarh,Bhubaneswar,Kirana
+R0042,Shree Ram Bhandar,Balugaon,Bhubaneswar,Supermarket
+R0043,Mahavir Bhandar,Khordha,Bhubaneswar,Kirana
+R0044,Durga Mart,Balugaon,Bhubaneswar,Kirana
+R0045,Krishna Mart,Bhubaneswar,Bhubaneswar,Kirana
+R0046,Utkal General Store,Khordha,Bhubaneswar,General store
+R0047,Krishna Mart,Bhubaneswar,Bhubaneswar,Kirana
+R0048,Gayatri Enterprises,Jatni,Bhubaneswar,Kirana
+R0049,Shree Ram Mart,Khordha,Bhubaneswar,General store
+R0050,Mahavir Bhandar,Nayagarh,Bhubaneswar,Kirana
+R0051,Om Bhandar,Balugaon,Bhubaneswar,Kirana
+R0052,Laxmi Bhandar,Bhubaneswar,Bhubaneswar,Kirana
+R0053,Gayatri Agencies,Nayagarh,Bhubaneswar,General store
+R0054,Gayatri General Store,Jatni,Bhubaneswar,Chemist
+R0055,Laxmi Traders,Bhubaneswar,Bhubaneswar,General store
+R0056,Sai Stores,Nayagarh,Bhubaneswar,General store
+R0057,Bharati Stores,Balugaon,Bhubaneswar,Kirana
+R0058,Ganesh Mart,Jatni,Bhubaneswar,General store
+R0059,New General Store,Khordha,Bhubaneswar,General store
+R0060,Shree Ram Mart,Khordha,Bhubaneswar,General store
+R0061,New Bhandar,Bhubaneswar,Bhubaneswar,Kirana
+R0062,Santoshi Enterprises,Balugaon,Bhubaneswar,Kirana
+R0063,Maa Tarini Traders,Puri,Bhubaneswar,Kirana
+R0064,Shree Ram Kirana,Puri,Bhubaneswar,Supermarket
+R0065,Kalinga Stores,Bhubaneswar,Bhubaneswar,Kirana
+R0066,Durga Kirana,Puri,Bhubaneswar,Kirana
+R0067,Raj Stores,Khordha,Bhubaneswar,Kirana
+R0068,Annapurna General Store,Jatni,Bhubaneswar,Kirana
+R0069,Om Kirana,Nayagarh,Bhubaneswar,Kirana
+R0070,Gayatri Kirana,Khordha,Bhubaneswar,Kirana
+R0071,Laxmi Traders,Nayagarh,Bhubaneswar,General store
+R0072,Star Bhandar,Puri,Bhubaneswar,General store
+R0073,Durga Stores,Khordha,Bhubaneswar,General store
+R0074,Laxmi Kirana,Puri,Bhubaneswar,Kirana
+R0075,Sai Stores,Khordha,Bhubaneswar,Kirana
+R0076,Laxmi Enterprises,Jagatsinghpur,Cuttack,Chemist
+R0077,Star Mart,Choudwar,Cuttack,Kirana
+R0078,Krishna General Store,Jagatsinghpur,Cuttack,Kirana
+R0079,Jagannath Kirana,Choudwar,Cuttack,Kirana
+R0080,Krishna Stores,Jagatsinghpur,Cuttack,General store
+R0081,Shree Ram General Store,Cuttack,Cuttack,Chemist
+R0082,New Bhandar,Athagarh,Cuttack,Kirana
+R0083,Shree Ram Mart,Choudwar,Cuttack,Kirana
+R0084,Mahavir Stores,Cuttack,Cuttack,Chemist
+R0085,New General Store,Salepur,Cuttack,General store
+R0086,Annapurna General Store,Cuttack,Cuttack,Kirana
+R0087,Bharati Stores,Salepur,Cuttack,Kirana
+R0088,Durga Agencies,Cuttack,Cuttack,Kirana
+R0089,Bharati Agencies,Jagatsinghpur,Cuttack,Kirana
+R0090,Sai Bhandar,Choudwar,Cuttack,General store
+R0091,Biswanath Stores,Choudwar,Cuttack,Kirana
+R0092,Star Stores,Choudwar,Cuttack,Kirana
+R0093,Star Agencies,Salepur,Cuttack,General store
+R0094,Raj Enterprises,Kendrapara,Cuttack,Kirana
+R0095,Maa Tarini Stores,Kendrapara,Cuttack,Kirana
+R0096,Krishna Traders,Athagarh,Cuttack,Supermarket
+R0097,Durga Kirana,Jagatsinghpur,Cuttack,General store
+R0098,Krishna Enterprises,Cuttack,Cuttack,Kirana
+R0099,Bharati Traders,Kendrapara,Cuttack,Kirana
+R0100,Annapurna Enterprises,Salepur,Cuttack,General store
+R0101,Santoshi Kirana,Salepur,Cuttack,General store
+R0102,Durga Kirana,Cuttack,Cuttack,Kirana
+R0103,Annapurna Bhandar,Jagatsinghpur,Cuttack,Supermarket
+R0104,Utkal Kirana,Choudwar,Cuttack,General store
+R0105,Utkal Enterprises,Kendrapara,Cuttack,Kirana
+R0106,Santoshi Traders,Athagarh,Cuttack,Kirana
+R0107,New General Store,Salepur,Cuttack,General store
+R0108,Biswanath Mart,Kendrapara,Cuttack,General store
+R0109,Utkal Enterprises,Cuttack,Cuttack,Kirana
+R0110,Utkal Traders,Choudwar,Cuttack,Kirana
+R0111,Biswanath Traders,Kendrapara,Cuttack,Kirana
+R0112,Santoshi Agencies,Athagarh,Cuttack,Kirana
+R0113,Utkal Agencies,Cuttack,Cuttack,Kirana
+R0114,Kalinga General Store,Kendrapara,Cuttack,Kirana
+R0115,Jagannath Mart,Choudwar,Cuttack,Kirana
+R0116,Jagannath Mart,Athagarh,Cuttack,Chemist
+R0117,Star Traders,Kendrapara,Cuttack,General store
+R0118,Mahavir Enterprises,Athagarh,Cuttack,Kirana
+R0119,Santoshi Mart,Choudwar,Cuttack,Supermarket
+R0120,Raj Traders,Athagarh,Cuttack,General store
+R0121,Star Traders,Athagarh,Cuttack,Kirana
+R0122,Durga Agencies,Salepur,Cuttack,Kirana
+R0123,Gayatri Traders,Choudwar,Cuttack,Kirana
+R0124,Om Enterprises,Kendrapara,Cuttack,General store
+R0125,Durga Mart,Choudwar,Cuttack,General store
+R0126,Gayatri Traders,Choudwar,Cuttack,Chemist
+R0127,Utkal Mart,Choudwar,Cuttack,General store
+R0128,Bharati Kirana,Choudwar,Cuttack,General store
+R0129,Sai Agencies,Choudwar,Cuttack,Kirana
+R0130,Sai Enterprises,Athagarh,Cuttack,Kirana
+R0131,Shree Ram Bhandar,Jagatsinghpur,Cuttack,Kirana
+R0132,Shree Ram Stores,Athagarh,Cuttack,Chemist
+R0133,Jagannath Stores,Jagatsinghpur,Cuttack,General store
+R0134,Laxmi Traders,Cuttack,Cuttack,General store
+R0135,Sai Mart,Athagarh,Cuttack,Kirana
+R0136,Mahavir General Store,Athagarh,Cuttack,Supermarket
+R0137,Utkal Agencies,Athagarh,Cuttack,General store
+R0138,Utkal Mart,Choudwar,Cuttack,General store
+R0139,Star Traders,Salepur,Cuttack,Kirana
+R0140,Shree Ram Kirana,Choudwar,Cuttack,Kirana
+R0141,Biswanath Kirana,Kendrapara,Cuttack,Kirana
+R0142,Gayatri Agencies,Choudwar,Cuttack,Kirana
+R0143,Durga Stores,Athagarh,Cuttack,General store
+R0144,Maa Tarini Stores,Salepur,Cuttack,Kirana
+R0145,Kalinga Stores,Salepur,Cuttack,Kirana
+R0146,Utkal Agencies,Cuttack,Cuttack,Kirana
+R0147,Santoshi Enterprises,Salepur,Cuttack,Kirana
+R0148,Jagannath Bhandar,Salepur,Cuttack,Kirana
+R0149,Krishna Agencies,Athagarh,Cuttack,Kirana
+R0150,Sai Kirana,Athagarh,Cuttack,Kirana
+R0151,Santoshi Stores,Athagarh,Cuttack,Chemist
+R0152,Durga Mart,Cuttack,Cuttack,Kirana
+R0153,Shree Ram Bhandar,Kendrapara,Cuttack,Kirana
+R0154,New Agencies,Kendrapara,Cuttack,General store
+R0155,Santoshi Stores,Athagarh,Cuttack,General store
+R0156,Maa Tarini Enterprises,Athagarh,Cuttack,Kirana
+R0157,Kalinga Bhandar,Salepur,Cuttack,Kirana
+R0158,Laxmi Traders,Cuttack,Cuttack,Kirana
+R0159,Jagannath Traders,Salepur,Cuttack,General store
+R0160,Shree Ram Bhandar,Choudwar,Cuttack,Kirana
+R0161,Biswanath Traders,Choudwar,Cuttack,Supermarket
+R0162,Raj Agencies,Kendrapara,Cuttack,Kirana
+R0163,Biswanath Enterprises,Salepur,Cuttack,Kirana
+R0164,Laxmi Bhandar,Athagarh,Cuttack,General store
+R0165,Mahavir Kirana,Cuttack,Cuttack,Kirana

@@ -1,0 +1,6 @@
+invoice_no,line_no,invoice_date,depot,retailer_id,sku_code,qty_cases,rate_per_case_inr,discount_pct,status
+I1,1,2025-04-01,Cuttack,R1,BV-108,4,1250,2,INVOICED
+I1,1,2025-04-01,Cuttack,R1,BV-108,4,1250,2,INVOICED
+I1,2,,Cuttack,R1,BV-108,4,1250,2,INVOICED
+I2,1,2025-04-02,Cuttack,R1,BV-108,0,1250,2,INVOICED
+I2,2,2025-04-02,Cuttack,R1,XX-999,3,1250,2,INVOICED
