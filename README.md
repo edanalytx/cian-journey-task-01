@@ -17,3 +17,7 @@ make test
 - `reports/data_quality.json`: lines read, repeats removed, rejected and kept
 
 Repeats (same invoice and line number) are removed first. If a line has more than one problem, the reason is the first of: missing date, bad quantity, unknown item.
+
+## How to rebuild
+
+On a fresh copy, run `make setup` and then `make data describe`. This makes the clean register, the files in `reports/mis/` and the charts in `reports/charts/` again from `data/raw/`. The note `reports/h1_review.md` is written by hand from those files.

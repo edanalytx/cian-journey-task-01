@@ -20,3 +20,4 @@ test:             ## run every test, the same way GitHub Actions does
 
 describe:         ## build the reports from the clean data
 	$(PY) -m src.mis
+	$(PY) -m src.charts
